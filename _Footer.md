@@ -1,0 +1,1 @@
+This project is proudly presented and maintained by [Nicola Suter](http://tech.nicolonsky.ch/)
