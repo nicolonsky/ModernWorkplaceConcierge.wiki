@@ -14,7 +14,7 @@ In order to sign-in you users you need to create a multi tenant app registration
 
 * Note down the URL of your Azure Web App ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppServiceURL.png)
 
-![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/NewAppRegistration.png)
+* Create a new App registration. Make sure to select Multi-Tenant for the supported account types! Enter the previously collected URL as reply-url. [](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/NewAppRegistration.png)
 
 ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppRegistrationMain.png)
 
