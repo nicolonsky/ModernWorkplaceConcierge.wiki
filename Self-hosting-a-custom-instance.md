@@ -25,3 +25,9 @@ In order to sign-in you users you need to create a multi tenant app registration
 ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppID.png)
 
 ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/WebAppSettings.png)
+
+## Updating your instance
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/Update.png)
+
+## Current limitations
+* Version is always displayed as 1.0.0 for self-hosted instances
