@@ -12,4 +12,16 @@ If you cannot use the tool from the public instance (because of legal and/or com
 
 In order to sign-in you users you need to create a multi tenant app registration in your tenant.
 
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppServiceURL.png)
+
 ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/NewAppRegistration.png)
+
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppRegistrationMain.png)
+
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppIdTokens.png)
+
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/ClientSecret.png)
+
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppID.png)
+
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/WebAppSettings.png)
