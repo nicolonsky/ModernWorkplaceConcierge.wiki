@@ -11,3 +11,5 @@ If you cannot use the tool from the public instance (because of legal and/or com
 ## Azure AD App registration
 
 In order to sign-in you users you need to create a multi tenant app registration in your tenant.
+
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/NewAppRegistration.png)
