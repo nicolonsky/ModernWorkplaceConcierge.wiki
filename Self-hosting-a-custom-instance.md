@@ -1,4 +1,4 @@
-If you cannot use the tool from the pulbic instance (because of legal and compliance reasons) you can deploy your own instance on Azure.
+If you cannot use the tool from the public instance (because of legal and/or compliance reasons) you can deploy your own instance on Azure. Assuming that usage will be on a commercial basis donations are highly appreciated. 
 
 ## Deploy to Azure
 
