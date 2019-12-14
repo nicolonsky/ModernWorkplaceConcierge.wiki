@@ -1,4 +1,4 @@
-If you cannot use the tool from the public instance (because of legal and/or compliance reasons) you can deploy your own instance on Azure. When you intend to use this tool on a commercial basis [donations are highly appreciated](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3G942ADJY78QW&source=url). 
+If you cannot use the tool from the public instance (because of legal and/or compliance reasons) you can deploy your own instance on Azure. When you intend to use the ModernWorkplaceConcierge on a commercial basis [donations are highly appreciated](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3G942ADJY78QW&source=url). 
 
 ## Deploy to Azure
 Deploy the ModernWorkplaceConcierge in your tenant. By default the free Azure app service plan is selected.
