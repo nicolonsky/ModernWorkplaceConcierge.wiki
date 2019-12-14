@@ -14,19 +14,25 @@ In order to sign-in you users you need to create a multi tenant app registration
 
 * Note down the URL of your Azure Web App ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppServiceURL.png)
 
-* Create a new App registration. Make sure to select Multi-Tenant for the supported account types! Enter the previously collected URL as reply-url. ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/NewAppRegistration.png)
+* Create a new App registration ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/NewAppRegistration.png)
 
+* Make sure to select Multi-Tenant for the supported account types! Enter the previously collected URL as reply-url 
 ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppRegistrationMain.png)
 
+* Allow the app registration to issue ID tokens, enter {appurl}/Account/SignOut as signout-url.
 ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppIdTokens.png)
 
+* Create a new client secret and note it down
 ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/ClientSecret.png)
 
+* Note down your app ID
 ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppID.png)
 
+* Add the app ID, app secret and url you previously collected to your webapp configuration
 ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/WebAppSettings.png)
 
 ## Updating your instance
+* To update your instance initiate a sync in the deployment center
 ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/Update.png)
 
 ## Current limitations
