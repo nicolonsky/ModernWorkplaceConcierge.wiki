@@ -1,0 +1,13 @@
+If you cannot use the tool from the pulbic instance (because of legal and compliance reasons) you can deploy your own instance:
+
+## Deploy to Azure
+
+[![Deploy to Azure](https://azurecomcdn.azureedge.net/mediahandler/acomblog/media/Default/blog/deploybutton.png)](https://azuredeploy.net/)
+
+<a href="http://armviz.io/#/?load=https://raw.githubusercontent.com/nicolonsky/ModernWorkplaceConcierge/dev/azuredeploy.json" target="_blank">
+  <img src="http://armviz.io/visualizebutton.png"/>
+</a>
+
+## Azure AD App registration
+
+In order to sign-in you users you need to create a multi tenant app registration in your tenant.
