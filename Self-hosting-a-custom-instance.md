@@ -31,6 +31,9 @@ In order to sign-in you users you need to create a multi tenant app registration
 * Add the app ID, app secret and url you previously collected to your webapp configuration
 ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/WebAppSettings.png)
 
+* Try to sign-in and consent to the requested permissions
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/Consent.png)
+
 ## Updating your instance
 * To update your instance initiate a sync in the deployment center
 ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/Update.png)
