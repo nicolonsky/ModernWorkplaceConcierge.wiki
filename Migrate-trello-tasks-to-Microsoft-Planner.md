@@ -1,10 +1,10 @@
-The Modern Workplace Concierge assists you with the migration from trello to Microsoft Planner. 
+The [Modern Workplace Concierge](https://mwconcierge.azurewebsites.net/) assists you with the migration from trello to Microsoft Planner. 
 
 ## Migration instructions
 
 1. Create a new planner
 2. Export trello board as JSON
-3. Run the import with the Modern Workplace Concierge
+3. Run the import with the [Modern Workplace Concierge](https://mwconcierge.azurewebsites.net/)
 
 ## Migrated data and conversion
 The trello data is represented in Microsoft Planner with the following attributes:
