@@ -1,4 +1,4 @@
-The [Modern Workplace Concierge](https://mwconcierge.azurewebsites.net/) assists you with the migration from trello to Microsoft Planner. 
+The [Modern Workplace Concierge](https://mwconcierge.azurewebsites.net/) assists you with the migration from trello to [Office 365 Planner](https://tasks.office.com). 
 
 ## Migration instructions
 
