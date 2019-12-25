@@ -1,5 +1,3 @@
-# Migrate trello tasks to Microsoft Planner
-
 The Modern Workplace Concierge assists you with the migration from trello to Microsoft Planner. 
 
 ## Migration instructions
