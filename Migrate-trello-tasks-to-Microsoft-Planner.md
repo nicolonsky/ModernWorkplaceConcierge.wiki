@@ -1,0 +1,19 @@
+# Migrate trello tasks to Microsoft Planner
+
+The Modern Workplace Concierge assists you with the migration from trello to Microsoft Planner.
+
+## Migration instructions
+
+1. Create a new planner
+2. Export trello board as JSON
+3. Run the import with the Modern Workplace Concierge
+
+## Migrated data and conversion
+The trello data is represented in Microsoft Planner with the following attributes:
+* Lists in trello --> Planner buckets
+* Task title
+* Task description
+* Task status [completed / open]
+* Task DueDateTime
+* Task Assigned user (Display name for the user in Office 365 needs to match!)
+* Task attachments
