@@ -6,6 +6,8 @@ The [Modern Workplace Concierge](https://mwconcierge.azurewebsites.net/) assists
 2. Export trello board as JSON
 3. Run the import with the [Modern Workplace Concierge](https://mwconcierge.azurewebsites.net/)
 
+![Import](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/Planner/Planner.gif)
+
 ## Migrated data and conversion
 The trello data is represented in Microsoft Planner with the following attributes:
 * Lists in trello --> Planner buckets
