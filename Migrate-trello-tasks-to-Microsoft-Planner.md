@@ -19,4 +19,4 @@ The trello data is represented in Microsoft Planner with the following attribute
 * Task attachments
 * Task checklists
     * Multiple checklists are merged in Planner because only one checklist per task is supported
-    * Please note: checklist order and status [checked / unchecked] is discarded because of Microsoft Graph ASP.NET SDK limitations
+    * Checklist order and status [checked / unchecked] is discarded because of Graph ASP.NET SDK limitations
