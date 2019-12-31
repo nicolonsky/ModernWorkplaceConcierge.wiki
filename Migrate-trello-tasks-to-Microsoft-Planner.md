@@ -18,5 +18,5 @@ The trello data is represented in Microsoft Planner with the following attribute
 * Task Assigned user (Display name for the user in Office 365 needs to match!)
 * Task attachments
 * Task checklists
-    * multiple checklists are merged in Planner because planner supports only one checklist per task 
-    * (please note that the checklist order and status [checked / unchecked] is discarded because of Microsoft Graph ASP.NET SDK limitations)
+    * Multiple checklists are merged in Planner because planner supports only one checklist per task 
+    * Please note: checklist order and status [checked / unchecked] is discarded because of Microsoft Graph ASP.NET SDK limitations
