@@ -13,3 +13,9 @@ The Modern Workplace Concierge supports exporting and importing the following en
 | Enrollment restrictions | x |  |
 | Windows enrollment settings | x |  |
 | Scope tags | x |  |
+
+### Non-configuration exports
+| Type        | Export           | Import  |
+| ------------- |-------------| -----|
+| PowerShell scripts in *.ps1 format | x |  |
+| Offline autopilot profiles | x |  |
