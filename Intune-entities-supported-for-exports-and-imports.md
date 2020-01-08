@@ -1,0 +1,14 @@
+The Modern Workplace Concierge supports exporting and importing the following Intune configuration types:
+
+| Type        | Export           | Import  |
+| ------------- |-------------| -----|
+| Compliance policies | x | x |
+| Configuration profiles | x | x |
+| PowerShell scripts | x | x |
+| Windows 10 update rings | x | x |
+| App protection policies | x | x |
+| App configuration policies | x | x |
+| Windows Autopilot deployment profiles | x | x |
+| Enrollment restrictions | x |  |
+| Windows enrollment settings | x |  |
+| Scope tags | x |  |
