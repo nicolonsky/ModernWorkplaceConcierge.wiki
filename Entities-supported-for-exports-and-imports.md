@@ -1,7 +1,6 @@
-The Modern Workplace Concierge supports exporting and importing the following entities:
+The Modern Workplace Concierge supports exporting and importing the following entities.
 
 ## Intune configuration: 
-
 | Type        | Export           | Import  |
 | ------------- |-------------| -----|
 | Compliance policies | x | x |
