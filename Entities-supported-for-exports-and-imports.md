@@ -1,6 +1,6 @@
 The Modern Workplace Concierge supports exporting and importing the following entities.
 
-## Intune configuration: 
+### Intune (MEM)
 | Type        | Export           | Import  |
 | ------------- |-------------| -----|
 | Compliance policies | x | x |
@@ -14,18 +14,18 @@ The Modern Workplace Concierge supports exporting and importing the following en
 | Windows enrollment settings | x |  |
 | Scope tags | x |  |
 
-### Non-configuration exports
+#### Non-configuration exports
 | Type        | Export           | Import  |
 | ------------- |-------------| -----|
 | PowerShell scripts in *.ps1 format | x |  |
 | Offline autopilot profiles | x |  |
 
-## Azure AD configuration: 
+### Azure AD configuration: 
 | Type        | Export           | Import  |
 | ------------- |-------------| -----|
 | Conditional access policies | x | x |
 
-## Office 365 Planner
+### Office 365 Planner
 | Type        | Export           | Import  |
 | ------------- |-------------| -----|
 | Exported trello boards in *.json format |  | x |
