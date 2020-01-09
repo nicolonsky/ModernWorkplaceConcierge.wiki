@@ -19,3 +19,13 @@ The Modern Workplace Concierge supports exporting and importing the following en
 | ------------- |-------------| -----|
 | PowerShell scripts in *.ps1 format | x |  |
 | Offline autopilot profiles | x |  |
+
+## Azure AD configuration: 
+| Type        | Export           | Import  |
+| ------------- |-------------| -----|
+| Conditional access policies | x | x |
+
+## Office 365 Planner
+| Type        | Export           | Import  |
+| ------------- |-------------| -----|
+| Exported trello boards in *.json format |  | x |
