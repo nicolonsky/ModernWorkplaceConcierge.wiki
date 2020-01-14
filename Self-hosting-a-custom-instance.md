@@ -13,9 +13,9 @@ Deploy the ModernWorkplaceConcierge in your tenant. By default the free Azure ap
 
 In order to sign-in you users you need to create a multi tenant app registration in your tenant.
 
-* Note down the URL of your Azure Web App ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppServiceURL.png)
+* Note down the URL of your Azure Web App ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/master/Doc/SelfHosting/AppServiceURL.png)
 
-* Create a new App registration ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/NewAppRegistration.png)
+* Create a new App registration ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/master/Doc/SelfHosting/NewAppRegistration.png)
 
 * Make sure to select Multi-Tenant for the supported account types! Enter the previously collected URL as reply-url 
 ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/master/Doc/SelfHosting/AppRegistrationMain.png)
