@@ -18,26 +18,26 @@ In order to sign-in you users you need to create a multi tenant app registration
 * Create a new App registration ![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/NewAppRegistration.png)
 
 * Make sure to select Multi-Tenant for the supported account types! Enter the previously collected URL as reply-url 
-![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppRegistrationMain.png)
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/master/Doc/SelfHosting/AppRegistrationMain.png)
 
 * Allow the app registration to issue ID tokens, enter {appurl}/Account/SignOut as signout-url.
-![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppIdTokens.png)
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/master/Doc/SelfHosting/AppIdTokens.png)
 
 * Create a new client secret and note it down
-![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/ClientSecret.png)
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/master/Doc/SelfHosting/ClientSecret.png)
 
 * Note down your app ID
-![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/AppID.png)
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/master/Doc/SelfHosting/AppID.png)
 
 * Add the app ID, app secret and url you previously collected to your webapp configuration
-![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/WebAppSettings.png)
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/master/Doc/SelfHosting/WebAppSettings.png)
 
 * Try to sign-in and consent to the requested permissions
-![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/Consent.png)
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/master/Doc/SelfHosting/Consent.png)
 
 ## Updating your instance
 * To update your instance initiate a sync in the deployment center
-![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/dev/Doc/SelfHosting/Update.png)
+![](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/master/Doc/SelfHosting/Update.png)
 
 ## Current limitations
 * Version is always displayed as 1.0.0 for self-hosted instances
