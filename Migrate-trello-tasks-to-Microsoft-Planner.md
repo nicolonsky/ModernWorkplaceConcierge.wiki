@@ -22,3 +22,5 @@ The trello data is represented in Microsoft Planner with the following attribute
 * Task checklists
     * Multiple checklists are merged in Planner because only one checklist per task is supported
     * Checklist order and status [checked / unchecked] is discarded because of Graph ASP.NET SDK limitations
+   * Checklists in Planner are limited to 20 entries, if you have more these are discarded and a warning is displayed
+   * Checklist items in Planner are limited to 100 characters, if you have more, the text get's truncated and a warning is displayed
