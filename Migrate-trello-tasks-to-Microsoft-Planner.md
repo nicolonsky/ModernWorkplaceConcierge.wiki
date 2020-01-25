@@ -10,6 +10,7 @@ The [Modern Workplace Concierge](https://mwconcierge.azurewebsites.net/) assists
 
 ## Migrated data and conversion
 **This list is intended as exhaustive and regularly updated. Entities not specified here are not migrated to planner.**
+
 trello data is represented in Microsoft Planner with the following attributes:
 * Archived lists in trello --> discarded
 * Tasks in archived trello lists --> discarded
