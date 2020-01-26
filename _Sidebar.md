@@ -1,1 +1,0 @@
-[Support this project](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3G942ADJY78QW&source=url)
