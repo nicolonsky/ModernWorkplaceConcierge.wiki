@@ -14,7 +14,7 @@ The Modern Workplace Concierge supports exporting and importing the following en
 | Windows enrollment settings | x |  |
 | Scope tags | x |  |
 
-*Windows Information Protection Policy assigned apps are neither imported nor exported
+*Assigned apps for Windows Information Protection Policies targeting unmanaged devices are neither imported nor exported
 
 #### Non-configuration exports
 | Type        | Export           | Import  |
