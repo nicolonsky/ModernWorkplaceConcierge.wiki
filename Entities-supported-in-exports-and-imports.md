@@ -7,12 +7,14 @@ The Modern Workplace Concierge supports exporting and importing the following en
 | Configuration profiles | x | x |
 | PowerShell scripts | x | x |
 | Windows 10 update rings | x | x |
-| App protection policies | x | x |
+| App protection policies* | x | x |
 | App configuration policies | x | x |
 | Windows Autopilot deployment profiles | x | x |
 | Enrollment restrictions | x |  |
 | Windows enrollment settings | x |  |
 | Scope tags | x |  |
+
+*Windows Information Protection Policy assigned apps are neither imported nor exported
 
 #### Non-configuration exports
 | Type        | Export           | Import  |
