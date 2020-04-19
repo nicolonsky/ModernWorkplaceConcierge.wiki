@@ -1,0 +1,1 @@
+Follow this guide [by AlexFilipin](https://github.com/AlexFilipin/ConditionalAccess/wiki#post-policy-set-deployment-tasks)
