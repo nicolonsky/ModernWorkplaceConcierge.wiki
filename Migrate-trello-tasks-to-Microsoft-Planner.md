@@ -26,3 +26,7 @@ trello data is represented in Microsoft Planner with the following attributes:
     * Checklist order and status [checked / unchecked] is discarded because of Graph ASP.NET SDK limitations
    * Checklists in Planner are limited to 20 entries, if you have more these are discarded and a warning is displayed
    * Checklist items in Planner are limited to 100 characters, if you have more, the text get's truncated and a warning is displayed
+
+### Mapping trello accounts to Office 365 users
+Simply modify the ```fullName``` property in the ```"members": []``` of your exported trello json to match the display name of your desired Office 365 Account:
+![image](https://user-images.githubusercontent.com/32899754/80306207-1b523900-87c2-11ea-80f2-8e869e8a9b01.png)
