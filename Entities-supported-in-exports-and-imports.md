@@ -1,33 +1,26 @@
-The Modern Workplace Concierge supports exporting and importing the following entities.
+## Intune (MEM)
+| Type        | Export        | Import  |Update (PATCH) | Permission |
+| ------------- |-------------| ------|-----|------- |
+| Compliance policies | x | x | x | DeviceManagementConfiguration.ReadWrite.All |
+| Configuration profiles<sup>1</sup> | x | x | x | DeviceManagementConfiguration.ReadWrite.All |
+| PowerShell scripts | x | x |  x | DeviceManagementConfiguration.ReadWrite.All |
+| Windows 10 update rings | x | x | - | DeviceManagementConfiguration.ReadWrite.All |
+| App protection policies<sup>2,3</sup> | x | x |  x | DeviceManagementApps.ReadWrite.All |
+| App configuration policies | x | x | x | DeviceManagementApps.ReadWrite.All |
+| Windows Autopilot deployment profiles | x | x | x | DeviceManagementServiceConfig.ReadWrite.All |
+| Enrollment restrictions | x | - | - | DeviceManagementServiceConfig.ReadWrite.All |
+| Windows enrollment settings | x | - |- | DeviceManagementServiceConfig.ReadWrite.All |
+| Scope tags | x | -  |- | DeviceManagementServiceConfig.ReadWrite.All |
 
-### Intune (MEM)
-| Type        | Export           | Import  |
-| ------------- |-------------| -----|
-| Compliance policies | x | x |
-| Configuration profiles | x | x |
-| PowerShell scripts | x | x |
-| Windows 10 update rings | x | x |
-| App protection policies* | x | x |
-| App configuration policies | x | x |
-| Windows Autopilot deployment profiles | x | x |
-| Enrollment restrictions | x |  |
-| Windows enrollment settings | x |  |
-| Scope tags | x |  |
+<sup>1</sup> Administrative Template Configurations are neither exported nor imported. See https://github.com/nicolonsky/ModernWorkplaceConcierge/issues/40
 
-*Assigned apps for Windows Information Protection Policies targeting unmanaged devices are neither imported nor exported
+<sup>2</sup>Assigned apps for Windows Information Protection Policies targeting unmanaged devices are neither imported nor exported.
 
-#### Non-configuration exports
-| Type        | Export           | Import  |
-| ------------- |-------------| -----|
-| PowerShell scripts in *.ps1 format | x |  |
-| Offline autopilot profiles | x |  |
+<sup>3</sup>Windows Information Protection Policies are not updated
 
-### Azure AD configuration: 
-| Type        | Export           | Import  |
-| ------------- |-------------| -----|
-| Conditional access policies | x | x |
+## Azure AD Conditional Access: 
+| Type        | Export           | Import  | Update (PATCH) | Permission |
+| ------------- |-------------| -----| ----- | ----- |
+| Conditional access policies<sup>1</sup> | x | x | x | Policy.ReadWrite.ConditionalAccess, Application.Read.All, Policy.Read.All,
 
-### Office 365 Planner
-| Type        | Export           | Import  |
-| ------------- |-------------| -----|
-| Exported trello boards in *.json format |  | x |
+<sup>1</sup> Micorosft Graph API has currently a bug with device states, you need to enable them through the portal.
