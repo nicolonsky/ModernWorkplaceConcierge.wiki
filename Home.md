@@ -6,4 +6,4 @@ Welcome to the Modern Workplace Concierge wiki! All technical related documentat
 * [Conditional-Access-Documentation](https://github.com/nicolonsky/ModernWorkplaceConcierge/wiki/Conditional-Access-Documentation)
 
 
-![Modern Workplace Concierge](https://tech.nicolonsky.ch/content/images/2019/12/MwConcierge.png)
+![Modern Workplace Concierge](https://tech.nicolonsky.ch/content/images/2020/04/ModernWorkplaceConcierge-ConditionalAccess.png)
