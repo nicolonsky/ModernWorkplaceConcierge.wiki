@@ -4,6 +4,3 @@ Welcome to the Modern Workplace Concierge wiki! All technical related documentat
 * [Migrate-trello-tasks-to-Microsoft-Planner](https://github.com/nicolonsky/ModernWorkplaceConcierge/wiki/Migrate-trello-tasks-to-Microsoft-Planner)
 * [Entities-supported-for-exports-and-imports](https://github.com/nicolonsky/ModernWorkplaceConcierge/wiki/Entities-supported-in-exports-and-imports)
 * [Conditional-Access-Documentation](https://github.com/nicolonsky/ModernWorkplaceConcierge/wiki/Conditional-Access-Documentation)
-
-
-![Modern Workplace Concierge](https://tech.nicolonsky.ch/content/images/2020/04/ModernWorkplaceConcierge-ConditionalAccess.png)
