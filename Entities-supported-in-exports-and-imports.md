@@ -20,5 +20,5 @@
 
 ## Azure AD Conditional Access: 
 | Type        | Export           | Import  | Update (PATCH) | Permission |
-| ------------- |-------------| -----| ----- | ----- |
+| :-------------: |:-------------:| :-----:| :-----: | ----- |
 | Conditional access policies | x | x | x | Policy.ReadWrite.ConditionalAccess, Application.Read.All, Policy.Read.All |
