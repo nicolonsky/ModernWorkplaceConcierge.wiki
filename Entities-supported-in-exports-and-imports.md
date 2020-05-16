@@ -1,6 +1,6 @@
 ## Intune (MEM)
-| Type        | Export        | Import  |Update (PATCH) | Permission |
-| ------------- |-------------| ------|-----|------- |
+| Type        | Export        | Import  |Update | Permission |
+| ------------- |:-------:| :------:|:-----:|------- |
 | Compliance policies | x | x | x | DeviceManagementConfiguration.ReadWrite.All |
 | Configuration profiles<sup>1</sup> | x | x | x | DeviceManagementConfiguration.ReadWrite.All |
 | PowerShell scripts | x | x |  x | DeviceManagementConfiguration.ReadWrite.All |
