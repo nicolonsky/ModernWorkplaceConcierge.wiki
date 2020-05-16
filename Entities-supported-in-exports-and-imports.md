@@ -21,6 +21,4 @@
 ## Azure AD Conditional Access: 
 | Type        | Export           | Import  | Update (PATCH) | Permission |
 | ------------- |-------------| -----| ----- | ----- |
-| Conditional access policies<sup>1</sup> | x | x | x | Policy.ReadWrite.ConditionalAccess, Application.Read.All, Policy.Read.All,
-
-<sup>1</sup> Micorosft Graph API has currently a bug with device states, you need to enable them through the portal.
+| Conditional access policies | x | x | x | Policy.ReadWrite.ConditionalAccess, Application.Read.All, Policy.Read.All |
