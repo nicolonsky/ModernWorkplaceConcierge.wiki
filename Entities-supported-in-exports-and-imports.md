@@ -19,6 +19,6 @@
 <sup>3</sup>Windows Information Protection Policies are not updated
 
 ## Azure AD Conditional Access: 
-| Type        | Export           | Import  | Update (PATCH) | Permission |
-| :-------------: |:-------------:| :-----:| :-----: | ----- |
+| Type        | Export| Import  | Update | Permission |
+| ----------- |:-----:| :-----: | :-----:| -----------|
 | Conditional access policies | x | x | x | Policy.ReadWrite.ConditionalAccess, Application.Read.All, Policy.Read.All |
