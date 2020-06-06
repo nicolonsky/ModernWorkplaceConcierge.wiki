@@ -8,6 +8,8 @@ The [Modern Workplace Concierge](https://mwconcierge.azurewebsites.net/) assists
 
 ![Import](https://github.com/nicolonsky/ModernWorkplaceConcierge/blob/master/Doc/Planner/Planner.gif)
 
+If you're missing some planner plans your user has access to in the dropdown make sure to visit the plan first (issue on the Planner API). [Details](https://github.com/nicolonsky/ModernWorkplaceConcierge/issues/48).
+
 ## Migrated data and conversion
 **This list is intended as exhaustive and regularly updated. Entities not specified here are not migrated to planner.**
 
