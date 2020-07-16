@@ -10,7 +10,7 @@
 | Windows Autopilot deployment profiles | x | x | x | DeviceManagementServiceConfig.ReadWrite.All |
 | Enrollment restrictions | x | - | - | DeviceManagementServiceConfig.ReadWrite.All |
 | Windows enrollment settings | x | - |- | DeviceManagementServiceConfig.ReadWrite.All |
-| Scope tags | x | -  |- | DeviceManagementServiceConfig.ReadWrite.All |
+| Scope tags | x | x  |- | DeviceManagementServiceConfig.ReadWrite.All |
 
 <sup>1</sup> Administrative Template Configurations are neither exported nor imported. See https://github.com/nicolonsky/ModernWorkplaceConcierge/issues/40
 
