@@ -8,7 +8,7 @@ IntuneConfig_nicolasuter.ch.zip
 ┣ DeviceEnrollmentConfiguration/
 ┣ DeviceManagementScript/
 ┣ ManagedAppPolicy/
-┣ RoleAssignments/
+┣ RoleDefinition/
 ┣ RoleScopeTags/
 ┗ WindowsAutopilotDeploymentProfile/
 ```
