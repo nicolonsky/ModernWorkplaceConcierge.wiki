@@ -12,6 +12,7 @@
 | Enrollment restrictions | x | - | - | 
 | Windows enrollment settings | x | - |- |
 | Scope tags | x | x  |- |
+| Custom roles | x | x  | x |
 
 <sup>2</sup>Assigned apps for Windows Information Protection Policies targeting unmanaged devices are neither imported nor exported.
 
