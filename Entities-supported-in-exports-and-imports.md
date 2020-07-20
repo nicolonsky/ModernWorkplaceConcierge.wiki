@@ -9,10 +9,10 @@
 | App protection policies<sup>2,3</sup> | x | x |  x |
 | App configuration policies | x | x | x |
 | Windows Autopilot deployment profiles | x | x | x | 
-| Enrollment restrictions | x | - | - | 
-| Windows enrollment settings | x | - |- |
 | Scope tags | x | x  |- |
 | Custom roles | x | x  | x |
+| Enrollment restrictions | x | - | - | 
+| Windows enrollment settings | x | - |- |
 
 <sup>2</sup>Assigned apps for Windows Information Protection Policies targeting unmanaged devices are neither imported nor exported.
 
