@@ -12,7 +12,9 @@
 | Scope tags | x | x  |- |
 | Custom roles | x | x  | x |
 | Enrollment restrictions | x | - | - | 
-| Windows enrollment settings | x | - |- |
+| Windows enrollment settings<sup>1</sup> | x | - |- |
+
+<sup>1</sup> Contains configuration like Windows Hello for Business default settings
 
 <sup>2</sup>Assigned apps for Windows Information Protection Policies targeting unmanaged devices are neither imported nor exported.
 
