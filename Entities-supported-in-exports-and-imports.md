@@ -1,7 +1,7 @@
 ## Intune (MEM)
 | Type        | Export        | Import  |Update |
 | ------------- |:-------:| :------:|:-----:|
-| Compliance policies | x | x | x |
+| Compliance policies<sup>4</sup> | x | x | x |
 | Configuration profiles| x | x | x |
 | Administrative templates| x | x | - |
 | PowerShell scripts | x | x |  x |
@@ -19,6 +19,8 @@
 <sup>2</sup>Assigned apps for Windows Information Protection Policies targeting unmanaged devices are neither imported nor exported.
 
 <sup>3</sup>Windows Information Protection Policies are not updated.
+
+<sup>4</sup>Actions for noncompliance are overwritten with a default value of: "Mark as noncompliant immediately"
 
 ## Azure AD Conditional Access: 
 | Type        | Export| Import  | Update |
