@@ -11,6 +11,7 @@ The [Modern Workplace Concierge](https://mwconcierge.azurewebsites.net/) assists
 If you're missing some planner plans your user has access to in the dropdown make sure to visit the plan first (issue on the Planner API). [Details](https://github.com/nicolonsky/ModernWorkplaceConcierge/issues/48).
 
 ## Migrated data and conversion
+
 **This list is intended as exhaustive and regularly updated. Entities not specified here are not migrated to planner.**
 
 trello data is represented in Microsoft Planner with the following attributes:
@@ -30,5 +31,7 @@ trello data is represented in Microsoft Planner with the following attributes:
    * Checklist items in Planner are limited to 100 characters, if you have more, the text get's truncated and a warning is displayed
 
 ### Mapping trello accounts to Office 365 users
+
 Simply modify the ```fullName``` property in the ```"members": []``` of your exported trello json to match the display name of your desired Office 365 Account:
+
 ![image](https://user-images.githubusercontent.com/32899754/80306207-1b523900-87c2-11ea-80f2-8e869e8a9b01.png)
