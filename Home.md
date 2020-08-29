@@ -6,5 +6,6 @@ Welcome to the Modern Workplace Concierge wiki! All related documentation will b
 * [Conditional-Access-Documentation](https://github.com/nicolonsky/ModernWorkplaceConcierge/wiki/Conditional-Access-Documentation)
 * [File-and-folder-structure](https://github.com/nicolonsky/ModernWorkplaceConcierge/wiki/File-and-folder-structure)
 * [Required-permissions-to-use-this-tool](https://github.com/nicolonsky/ModernWorkplaceConcierge/wiki/Required-permissions-to-use-this-tool)
+* [Advanced-Features](https://github.com/nicolonsky/ModernWorkplaceConcierge/wiki/Advanced-Features)
 
 ![image](https://repository-images.githubusercontent.com/219161190/1c71ca00-ca82-11ea-9754-bdf5c189db89)
